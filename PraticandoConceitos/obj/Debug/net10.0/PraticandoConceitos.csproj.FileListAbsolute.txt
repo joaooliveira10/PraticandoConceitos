@@ -1,0 +1,14 @@
+/Users/joaooliveira/RiderProjects/PraticandoConceitos/PraticandoConceitos/bin/Debug/net10.0/PraticandoConceitos
+/Users/joaooliveira/RiderProjects/PraticandoConceitos/PraticandoConceitos/bin/Debug/net10.0/PraticandoConceitos.deps.json
+/Users/joaooliveira/RiderProjects/PraticandoConceitos/PraticandoConceitos/bin/Debug/net10.0/PraticandoConceitos.runtimeconfig.json
+/Users/joaooliveira/RiderProjects/PraticandoConceitos/PraticandoConceitos/bin/Debug/net10.0/PraticandoConceitos.dll
+/Users/joaooliveira/RiderProjects/PraticandoConceitos/PraticandoConceitos/bin/Debug/net10.0/PraticandoConceitos.pdb
+/Users/joaooliveira/RiderProjects/PraticandoConceitos/PraticandoConceitos/obj/Debug/net10.0/PraticandoConceitos.GeneratedMSBuildEditorConfig.editorconfig
+/Users/joaooliveira/RiderProjects/PraticandoConceitos/PraticandoConceitos/obj/Debug/net10.0/PraticandoConceitos.AssemblyInfoInputs.cache
+/Users/joaooliveira/RiderProjects/PraticandoConceitos/PraticandoConceitos/obj/Debug/net10.0/PraticandoConceitos.AssemblyInfo.cs
+/Users/joaooliveira/RiderProjects/PraticandoConceitos/PraticandoConceitos/obj/Debug/net10.0/PraticandoConceitos.csproj.CoreCompileInputs.cache
+/Users/joaooliveira/RiderProjects/PraticandoConceitos/PraticandoConceitos/obj/Debug/net10.0/PraticandoConceitos.dll
+/Users/joaooliveira/RiderProjects/PraticandoConceitos/PraticandoConceitos/obj/Debug/net10.0/refint/PraticandoConceitos.dll
+/Users/joaooliveira/RiderProjects/PraticandoConceitos/PraticandoConceitos/obj/Debug/net10.0/PraticandoConceitos.pdb
+/Users/joaooliveira/RiderProjects/PraticandoConceitos/PraticandoConceitos/obj/Debug/net10.0/PraticandoConceitos.genruntimeconfig.cache
+/Users/joaooliveira/RiderProjects/PraticandoConceitos/PraticandoConceitos/obj/Debug/net10.0/ref/PraticandoConceitos.dll
